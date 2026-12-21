@@ -12,7 +12,7 @@ The motivation behind this project is to gain practical engineering experience a
 The primary criterion for project success is achieving a flight speed exceeding 300 km/h. This target was selected based on the reported performance of other projects utilising hobby-grade components.
 
 ### 1.2 Restrictions
-The UAV is intended to operate within Norwegian airspace under the A3 subcategory of the Open category, subject to the applicable operational restrictions. These restrictions are outlined [here](https://www.luftfartstilsynet.no/en/drones/veiledning/open-category/).
+The UAV is intended to operate within the A3 subcategory of the Open category, subject to the applicable operational restrictions [1].
 The UAV will utilise analogue video transmission, ExpressLRS, and Betaflight, as the equipment required to operate these systems is already available.
 The project is subject to a maximum budget of NOK 5,000 and a target development period of two months, with an intended completion date of 20 February 2027.
 
@@ -45,6 +45,11 @@ The prototype will be evaluated through analytical, computational, and experimen
 ## 9. Conclusion and Future Improvements
 
 ## 10. References
+[1] Norwegian Civil Aviation Authority, "Open Category."
+Available: [Luftfartstilsynet](https://www.luftfartstilsynet.no/en/drones/veiledning/open-category/).
+Accessed: 21 December 2026.
+
 
 ## License
 The project is under the **PolyForm Noncommercial License 1.0.0** license.
+
