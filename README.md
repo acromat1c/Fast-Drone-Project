@@ -26,23 +26,19 @@ The project encompasses the development and evaluation of an experimental UAV pr
 The scope is limited to the development of a single functional prototype using readily available components and accessible manufacturing methods. 
 The prototype will be evaluated through analytical, computational, and experimental methods to assess its characteristics and determine the extent to which the project objectives have been achieved.
 
-## 2. Preliminary research
-
-### 2.1 Existing projects and inspirations
-
-The field of high-speed electrically powered UAVs is well established within the military, industry, and more notably for this project hobby spaces. The field has progressed primarily through highly optimized record chasing builds like the current record holder *Apex Recordhunter* by *Quantum Systems* with a reported maximum speed of 727 km/h [2].
-
-The *Blackbird* by *biggsy_fpv* and *Drone Pro Hub* shown in the video *How to Build the FASTEST Drone in the World* served as initial inspiration and served as first contact with the topic [3]. Due to the ambitious nature of the work it far exceeds what is within the scope of this project, but it still serves to outline the challenges with projects within this field. 
-
 ## 2. Preliminary Research
 
-### 2.1 Existing Projects and Inspiration
+### 2.1 Research Background
 
 High-speed electrically powered UAVs have been explored across military, industrial, and hobbyist applications, with the latter being of particular relevance to this project. Developments in the field include specialised aircraft designed to pursue speed records. The *Blackbird*, developed by *biggsy_fpv* and *Drone Pro Hub* and presented in the video *How to Build the FASTEST Drone in the World*, served as the initial inspiration for this project [2]. Although the scale and ambitions of the Blackbird project extend considerably beyond the scope of the present project, it provides valuable insight into the practical engineering challenges associated with high-speed electrically powered flight.
 
-The two-part video series by _LuisEngineering_, comprising _3D Printed Mini Speed Drone_ and _The Fastest Mini Drone in the World?_, provided particularly valuable insights into the subject. Presented as a video diary documenting the development of a high-speed UAV, the series illustrates many of the practical engineering challenges associated with such a project. It served as an important reference for assessing the project's feasibility, understanding the extent of the work involved, and identifying areas of particular technical significance and engineering difficulty.
+The two-part video series by *LuisEngineering*, comprising *3D Printed Mini Speed Drone* [3] and *The Fastest Mini Drone in the World?* [4], provided particularly valuable insights into the subject. The series documents the development of a high-speed UAV, illustrating the practical difficulties and uncertainties encountered throughout the process. It served as an important reference for assessing the project's feasibility, establishing the extent of the work involved, and identifying areas of particular technical importance and complexity.
+
+Additional technical background on hobby-grade UAV systems and commercially available components was obtained from the YouTube channels of Joshua Bardwell [5] and Chris Rosser [6], as well as Oscar Liang's website [7]. These resources provided practical engineering context and complemented the information obtained from the previously reviewed projects.
 
 ### 2.2 Theoretical Background
+
+
 
 ## 3. Methodology
 ### 3.1 Engineering Challenges
@@ -77,6 +73,16 @@ The two-part video series by _LuisEngineering_, comprising _3D Printed Mini Spee
 [1] Norwegian Civil Aviation Authority, "Open category." Accessed: Dec. 21, 2026. [Online]. Available: https://www.luftfartstilsynet.no/en/drones/veiledning/open-category/
 
 [2] biggsy_fpv and Drone Pro Hub, "How to Build the FASTEST Drone in the World," YouTube, Sep. 20, 2026. Accessed: Dec. 22, 2026. [Online Video]. Available: https://www.youtube.com/watch?v=KwRSAfoW5uo
+
+[3] LuisEngineering, "3D Printed Mini Speed Drone," YouTube, [publication date]. Accessed: Dec. 22, 2026. [Online Video]. Available: https://www.youtube.com/watch?v=PYvJw_2wr7c
+
+[4] LuisEngineering, "The Fastest Mini Drone in the World?" YouTube, [publication date]. Accessed: Dec. 22, 2026. [Online Video]. Available: https://www.youtube.com/watch?v=modFK_NYPoo
+
+[5] J. Bardwell, "Joshua Bardwell," YouTube channel. Accessed: Dec. 22, 2026. [Online]. Available: https://www.youtube.com/@JoshuaBardwell
+
+[6] C. Rosser, "Chris Rosser," YouTube channel. Accessed: Dec. 22, 2026. [Online]. Available: https://www.youtube.com/@ChrisRosser
+
+[7] O. Liang, "Oscar Liang." Accessed: Dec. 22, 2026. [Online]. Available: https://oscarliang.com/
 
 ## License
 
